@@ -1,0 +1,4 @@
+- [x] Update HTML to include form with title (text), description (textarea), and image (file) inputs
+- [x] Update JavaScript to handle form submission, read image file, and create styled cards
+- [x] Update CSS to style cards and completed state
+- [x] Test the card creation, toggle completion, and remove functionality

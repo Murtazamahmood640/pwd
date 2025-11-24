@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar {
+      width: 100%;
+      display: flex;
+      height: 10vh;
+      align-items: center;
+      position: fixed;
+      background-color: white;
+
+    }
+
+    .logo {
+      width: 20%;
+    }
+
+    .menu {
+      width: 60%;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+    }
+
+    .button-cont {
+      width: 20%;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 20px;
+    }
+
+    .image {
+      width: 80%;
+    }
+
+    a {
+      color: rgb(0, 0, 0);
+      text-decoration: none;
+    }
+
+    button {
+      background-color: blue;
+      color: white;
+      border: 2px solid blue;
+      padding: 5px 10px;
+      border-radius: 20px;
+    }
+
+    .grid-cont {
+      display: grid;
+      grid-gap: 20px;
+      grid-template-columns: auto auto auto auto;
+    }
+
+    .grid {
+      width: 200px;
+      height: 200px;
+      background-color: black;
+
+    }
+
+    .section {
+
+      background-image: url(image1.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: bottom;
+
+    }
+
+    .banner {
+      width: 100%;
+      height: 60vh;
+      background-color: #000000;
+      opacity: 0.8;
+
+    }
+
+    h1 {
+      color: aliceblue;
+    }
+
+    .head {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 50vh;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 50px;
+      margin-bottom: 50px;
+    }
+
+    .childcard {
+      background-image: url(image1.jpg);
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 25%;
+      background-color: rgba(0, 0, 0, 0.411);
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+    }
+
+    .heading h2 {
+      text-align: center;
+      padding: 20px 0;
+      font-size: 36px;
+    }
+    .heading1 h2 {
+      padding: 20px 50px;
+      font-size: 36px;
+    }
+    .about-container{
+      display: flex;
+      width: 100%;
+    }
+    .about-left{
+      width: 60%;
+      display: flex;
+      flex-direction: column;
+      padding: 50px;
+      gap: 20px;
+    }
+    .about-right{
+      width: 40%;
+      display: flex;
+      justify-content: center;
+    }
+    .about-image{
+      width: 70%;
+    }
+    .about-button{
+      padding: 8px 12px;
+      width: 100px;
+    }
+    .head1{
+      text-align: left;
+    }
+    #form{
+      padding: 100px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+
+  <div class="section">
+
+    <div class="banner">
+      <div class="navbar">
+        <div class="logo">
+          <img class="image" src="logo.png" alt="Logo">
+        </div>
+        <div class="menu">
+          <a href="#">Home</a>
+          <a href="#aboutus">About</a>
+          <a href="#ourservices">Services</a>
+          <a href="#form">Contact</a>
+          <a href="table4.html">Feedback</a>
+          <i class="fa-regular fa-house"></i>
+
+        </div>
+        <div class="button-cont">
+          <button>Login</button>
+          <button>Register</button>
+        </div>
+      </div>
+      <div class="head">
+        <h1>Welcome to our website</h1>
+
+      </div>
+    </div>
+  </div>
+  <div id="ourservices">
+    <div class="heading">
+      <h2>Our Services</h2>
+    </div>
+    <div class="cards">
+      <div data-aos="zoom-in" class="childcard">
+        <h3>Development</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae odit quod officia temporibus ipsam asperiores
+          dolores velit iste fugit unde eos blanditiis culpa, nam, nihil dolorem quos nemo impedit enim?</p>
+        <button>Learn More</button>
+      </div>
+      <div data-aos="zoom-in" class="childcard">
+        <h3>Development</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae odit quod officia temporibus ipsam asperiores
+          dolores velit iste fugit unde eos blanditiis culpa, nam, nihil dolorem quos nemo impedit enim?</p>
+        <button>Learn More</button>
+      </div>
+      <div data-aos="zoom-in" class="childcard">
+        <h3>Development</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vitae odit quod officia temporibus ipsam asperiores
+          dolores velit iste fugit unde eos blanditiis culpa, nam, nihil dolorem quos nemo impedit enim?</p>
+        <button>Learn More</button>
+      </div>
+  
+    </div>
+  </div>
+  
+
+  <div id="aboutus">
+    <div class="heading1">
+      <h2>About us</h2>
+      <div class="about-container">
+        <div class="about-left">
+          <h4 class="head1">Welcome to our website</h4>
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nisi cum necessitatibus ut modi non animi
+            exercitationem, soluta veritatis vel, ipsum commodi totam id. Perspiciatis consectetur debitis dolore numquam,
+            qui excepturi.</p>
+            <button class="about-button">Learn More</button>
+        </div>
+        <div class="about-right">
+          <img class="about-image"src="img1.png" alt="">
+        </div>
+      </div>
+  
+    </div>
+  
+  </div>
+ 
+<div id="form">
+  <form>
+    <label for="name">Name:</label>
+    <input type="text" name="" id="" placeholder="Enter your name"><br>
+    <label for="date">Date:</label>
+    <input type="datetime-local" name="" id="" placeholder="Enter your name"><br>
+    <label for="phone">Phone no:</label>
+    <input type="number" name="" id="" placeholder="Enter your name"><br>
+    <label for="email">Email:</label>
+    <input type="email" name="" id="" placeholder="Enter your name"><br>
+    <label for="password">Password:</label>
+    <input type="password" name="" id="" placeholder="Enter your name"><br>
+    <label for="email">Select any day:</label>
+    <select name="" id="">
+        <option value="">Sunday</option>
+        <option value="">Monday</option>
+        <option value="">Tuesday</option>
+        <option value="">Wednesday</option>
+        <option value="">Thursday</option>
+        <option value="">Friday</option>
+        <option value="">Saturday</option>
+
+
+    </select><br>
+    <label for="">Enter Message</label><br>
+    <textarea name="" id="" rows="5"></textarea><br>
+    <input type="checkbox" name="" id=""> I have read all the information
+    <input type="checkbox" name="" id=""> I have read all the information
+    <input type="checkbox" name="" id=""> I have read all the information
+   <br> <label for="">Gender</label><br>
+    <input type="radio" name="gender" id=""> Male
+    <input type="radio" name="gender" id=""> Female
+    <input type="color" name="" id="">
+    <input type="file" name="" id="">
+    <input type="range" name="" id="">
+    <input type="search" name="" id="">
+</form>
+</div>
+  
+  <!-- <div class="grid-cont">
+      <div class="grid"></div>
+      <div class="grid"></div>
+      <div class="grid"></div>
+      <div class="grid"></div>
+      <div class="grid"></div>
+    </div> -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+</body>
+
+</html>

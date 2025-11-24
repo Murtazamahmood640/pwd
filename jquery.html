@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+    <style>
+        .card {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 10px;
+            margin: 10px;
+            width: 200px;
+            display: inline-block;
+            vertical-align: top;
+        }
+        .card img {
+            max-width: 100%;
+            height: auto;
+        }
+        .completed {
+            opacity: 0.5;
+            background-color: azure;
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+        $(document).ready(function () {
+            $('#taskForm').submit(function (e) {
+                e.preventDefault();
+                const title = $("#inputTitle").val();
+                const desc = $("#inputDesc").val();
+                const imageFile = $("#inputImage")[0].files[0];
+                if (title) {
+                    const card = $("<div></div>").addClass("card");
+                    const titleEl = $("<h3></h3>").text(title);
+                    const descEl = $("<p></p>").text(desc);
+                    card.append(titleEl);
+                    if (desc) card.append(descEl);
+                    if (imageFile) {
+                        const reader = new FileReader();
+                        reader.onload = function (e) {
+                            const img = $("<img>").attr("src", e.target.result);
+                            card.append(img);
+                        };
+                        reader.readAsDataURL(imageFile);
+                    }
+                    $('#cardContainer').append(card);
+                    $('#taskForm')[0].reset();
+                }
+            });
+            $('#cardContainer').on("click", ".card", function () {
+                $(this).toggleClass("completed");
+            });
+            $('#removeItem').click(function () {
+                $(".card.completed").remove();
+            });
+        });
+    </script>
+
+    <h1>To do list</h1>
+    <form id="taskForm">
+        <input type="text" id="inputTitle" placeholder="Enter title" required>
+        <textarea id="inputDesc" placeholder="Enter description"></textarea>
+        <input type="file" id="inputImage" accept="image/*">
+        <button type="submit" id="addItem">Add item</button>
+    </form>
+    <button id="removeItem">Remove completed</button>
+    <div id="cardContainer"></div>
+</body>
+
+</html>

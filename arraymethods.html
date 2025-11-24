@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods</title>
+</head>
+<body>
+    <script>
+        var arr = ['one','two','three'];
+        var arr1 = ['six', 'seven']
+        document.write("Array: " + arr + "<br>")
+        document.write("Length of array: " + arr.length + "<br>")
+        document.write("Item added : " + arr.push("four","five") + "<br>")
+        document.write("Updated Array: " + arr + "<br>")
+        document.write("Item removed : " + arr.pop() + "<br>")
+        document.write("Updated Array: " + arr + "<br>")
+        document.write("Item sorted : " + arr.sort() + "<br>")
+        document.write("Updated Array: " + arr + "<br>")
+        document.write("space added : " + arr.join(' , ') + "<br>")
+       var mergedArray = arr.concat(arr1)
+       document.write("Updated Array: " + mergedArray + "<br>")
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    var i =parseInt(prompt('Enter Nmber'));
+    var num =2;
+    while (num<=i-1) {
+        if (i % num == 0) {
+            console.log(i + 'is not a primary num')
+            break;
+        } 
+        num ++;
+    }
+    if (num == i){
+        console.log(i + " is a prime number ")
+    }
+
+    </script>
+</body>
+</html>

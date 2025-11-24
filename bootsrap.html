@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<style>
+    .navbar{
+        background-color: #333;
+        padding: 10px;
+    }
+    .navbar-toggler{
+        background: none;
+        border: none;
+        color: #fff;
+        font-size: 20px;
+        cursor: pointer;
+    }
+    .navbar-nav{
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: none;
+    }
+    .navbar-nav.active{
+        display: block;
+    }
+    .nav-items{
+        margin-bottom: 10px;
+    }
+    .nav-link{
+        color: #fff;
+        text-decoration: none;
+    }
+</style>
+
+    </head>
+
+<body>
+    <nav class="navbar">
+        <button class="navbar-toggler" onclick="toggleNavbar()" >&#9776</button>
+        <ul class="navbar-nav">
+            <li class="nav-items">
+                <a href="" class="nav-link">Home</a>
+            </li>
+            <li class="nav-items">
+                <a href="" class="nav-link">About</a>
+            </li>
+            <li class="nav-items">
+                <a href="" class="nav-link">Services</a>
+            </li>
+            <li class="nav-items">
+                <a href="" class="nav-link">Contact</a>
+            </li>
+        </ul>
+    </nav>
+   
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+        <script>
+            function toggleNavbar (){
+                document.querySelector('.navbar-nav').classList.toggle('active')
+            }
+        </script>
+</body>
+
+</html>
